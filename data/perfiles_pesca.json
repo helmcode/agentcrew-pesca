@@ -1,0 +1,2032 @@
+{
+  "metadatos": {
+    "version": "3.0",
+    "creado": "2026-04-25",
+    "fecha_referencia": "2026-04-02",
+    "especie_referencia": "choco",
+    "resultado_referencia": "buena pesca",
+    "accesos": [
+      "pie",
+      "pato",
+      "kayak",
+      "barco"
+    ],
+    "tecnicas": [
+      "surfcasting",
+      "spinning",
+      "egging",
+      "rockfishing",
+      "al_vivo",
+      "jigging",
+      "curricán"
+    ]
+  },
+  "condiciones_acceso": {
+    "pie": {
+      "etiqueta": "Pie",
+      "icono": "🦶",
+      "tecnicas_compatibles": [
+        "surfcasting",
+        "spinning",
+        "egging",
+        "rockfishing"
+      ],
+      "seguro": {
+        "altura_ola_max_m": 2.5,
+        "viento_max_kmh": 50
+      },
+      "precaucion": {
+        "altura_ola_max_m": 3.5
+      },
+      "no_recomendado": {
+        "altura_ola_min_m": 3.5,
+        "nota": "Mar muy gruesa — riesgo en costa rocosa"
+      }
+    },
+    "pato": {
+      "etiqueta": "Pato",
+      "icono": "🤿",
+      "tecnicas_compatibles": [
+        "rockfishing"
+      ],
+      "nota": "Nado con aletas para pescar en zonas rocosas de poca corriente. Solo rockfishing.",
+      "seguro": {
+        "altura_ola_max_m": 0.4,
+        "temp_agua_min_c": 17,
+        "viento_max_kmh": 15,
+        "marea_permitida": [
+          "entrante",
+          "llena"
+        ],
+        "coeficiente_marea_max": 80,
+        "visibilidad_min_m": 3,
+        "nota": "Agua calma, clara y templada. Marea entrante o llena — sin corriente fuerte."
+      },
+      "precaucion": {
+        "altura_ola_max_m": 0.6,
+        "temp_agua_min_c": 15,
+        "nota": "Agua algo fría o algo de movimiento. Neopreno 3mm mínimo."
+      },
+      "no_recomendado": {
+        "altura_ola_min_m": 0.6,
+        "temp_agua_max_c": 14,
+        "mareas_prohibidas": [
+          "vaciante",
+          "baja mar"
+        ],
+        "nota": "Corriente en vaciante o agua fría — peligroso para el pato."
+      }
+    },
+    "kayak": {
+      "etiqueta": "Kayak",
+      "icono": "🛶",
+      "tecnicas_compatibles": [
+        "spinning",
+        "egging",
+        "al_vivo",
+        "jigging",
+        "curricán",
+        "rockfishing"
+      ],
+      "seguro": {
+        "viento_max_kmh": 12,
+        "altura_ola_max_m": 0.5,
+        "direcciones_viento_prohibidas": [
+          "E",
+          "NE"
+        ],
+        "nota": "Levante (E/NE) empuja al exterior — prohibido sin importar la fuerza del viento."
+      },
+      "precaucion": {
+        "viento_max_kmh": 18,
+        "altura_ola_max_m": 0.8
+      },
+      "no_recomendado": {
+        "viento_min_kmh": 18,
+        "altura_ola_min_m": 0.8
+      },
+      "tipos_costa": {
+        "costa_abrigada": {
+          "ejemplos": [
+            "el_portil",
+            "rias_odiel_interior",
+            "isla_bacuta",
+            "laguna_el_portil",
+            "bocana_punta_umbria"
+          ],
+          "descripcion": "Lagunas, rías, estuarios con abrigo natural. Menor riesgo de derive offshore.",
+          "viento_max_kmh": 12,
+          "ola_max_m": 0.5,
+          "nota_levante": "El Levante (E/NE) es peligroso igualmente — puede empujar a canal abierto"
+        },
+        "costa_semi_expuesta": {
+          "ejemplos": [
+            "espigon_huelva",
+            "mazon_espigon",
+            "el_rompido",
+            "bocana_punta_umbria_14m",
+            "punta_umbria_exterior"
+          ],
+          "descripcion": "Espigones, bocanas, puntas con algo de protección o fácil regreso a tierra.",
+          "viento_max_kmh": 10,
+          "ola_max_m": 0.4,
+          "nota": "Reducir límites respecto a zonas abrigadas. Siempre con compañero."
+        },
+        "costa_expuesta": {
+          "ejemplos": [
+            "matalascanas",
+            "pico_del_loro",
+            "playa_mazon",
+            "rompientes_matalascanas",
+            "costa_donana"
+          ],
+          "descripcion": "Playa abierta sin abrigo en ninguna dirección. Mar de fondo puede sorprender. Lejos de ayuda.",
+          "viento_max_kmh": 8,
+          "ola_max_m": 0.3,
+          "direcciones_prohibidas": [
+            "E",
+            "NE",
+            "SE",
+            "S"
+          ],
+          "nota": "ZONA DE ALTO RIESGO EN KAYAK. Cualquier viento de componente E o SE puede dejar al kayakista sin opción de regreso. Solo salir con condiciones perfectas: viento <8 km/h Poniente, olas <0.3m, mar en calma absoluta. Siempre con teléfono, chaleco y compañero."
+        }
+      }
+    },
+    "barco": {
+      "etiqueta": "Barco",
+      "icono": "🚤",
+      "tecnicas_compatibles": [
+        "spinning",
+        "egging",
+        "al_vivo",
+        "jigging",
+        "curricán",
+        "rockfishing"
+      ],
+      "seguro": {
+        "viento_max_kmh": 20,
+        "altura_ola_max_m": 1.0
+      },
+      "precaucion": {
+        "viento_max_kmh": 30,
+        "altura_ola_max_m": 1.5
+      },
+      "no_recomendado": {
+        "viento_min_kmh": 30,
+        "altura_ola_min_m": 1.5
+      }
+    }
+  },
+  "tecnicas": {
+    "surfcasting": {
+      "etiqueta": "Surfcasting",
+      "icono": "🏄",
+      "accesos_compatibles": [
+        "pie"
+      ],
+      "ideal": {
+        "altura_ola_min_m": 0.4,
+        "altura_ola_max_m": 2.0,
+        "viento_min_kmh": 5,
+        "viento_max_kmh": 35
+      },
+      "penalizacion_mar_plana": {
+        "altura_ola_max_m": 0.4,
+        "penalizacion": -20
+      },
+      "especies_objetivo": [
+        "lubina",
+        "corvina",
+        "dorada",
+        "lenguado",
+        "pargo"
+      ],
+      "nota_equipo": "Plomo torpedo o grip. Cebo natural: sardina, gusano, navaja, berberecho."
+    },
+    "spinning": {
+      "etiqueta": "Spinning",
+      "icono": "🎣",
+      "accesos_compatibles": [
+        "pie",
+        "kayak",
+        "barco"
+      ],
+      "ideal": {
+        "altura_ola_max_m": 1.5,
+        "viento_max_kmh": 30
+      },
+      "especies_objetivo": [
+        "lubina",
+        "chopa",
+        "corvina",
+        "pargo",
+        "serviola"
+      ],
+      "nota_equipo": "Señuelos artificiales: jerkbaits, softbaits, poppers, minnows."
+    },
+    "egging": {
+      "etiqueta": "Egging",
+      "icono": "🦑",
+      "accesos_compatibles": [
+        "pie",
+        "kayak",
+        "barco"
+      ],
+      "ideal": {
+        "altura_ola_max_m": 0.8,
+        "viento_max_kmh": 20,
+        "visibilidad_min_m": 2
+      },
+      "especies_objetivo": [
+        "choco",
+        "calamar"
+      ],
+      "nota_equipo": "Egi (señuelo con corona de anzuelos) en distintos pesos y colores. Baja lento."
+    },
+    "rockfishing": {
+      "etiqueta": "Rockfishing",
+      "icono": "🪨",
+      "accesos_compatibles": [
+        "pie",
+        "pato"
+      ],
+      "ideal": {
+        "altura_ola_max_m": 0.5,
+        "viento_max_kmh": 20,
+        "visibilidad_min_m": 3,
+        "habitat": [
+          "rocoso",
+          "arrecife",
+          "posidonia"
+        ]
+      },
+      "especies_objetivo": [
+        "sargo",
+        "chopa",
+        "serrano",
+        "pargo",
+        "mero",
+        "congrio"
+      ],
+      "nota_equipo": "Drop shot, micro-jig, softbaits en fondos rocosos. Desde pato: ceba o señuelo presentado en vertical."
+    },
+    "al_vivo": {
+      "etiqueta": "Al vivo",
+      "icono": "🐟",
+      "accesos_compatibles": [
+        "pie",
+        "kayak",
+        "barco"
+      ],
+      "ideal": {
+        "altura_ola_max_m": 1.0,
+        "viento_max_kmh": 25
+      },
+      "especies_objetivo": [
+        "lubina",
+        "corvina",
+        "urta",
+        "pargo",
+        "serviola",
+        "atún"
+      ],
+      "nota_equipo": "Cebo vivo: sardina, liseta, salmonete, boga. Anzuelo en boca o lomo."
+    },
+    "jigging": {
+      "etiqueta": "Jigging",
+      "icono": "⚓",
+      "accesos_compatibles": [
+        "kayak",
+        "barco"
+      ],
+      "ideal": {
+        "altura_ola_max_m": 1.2,
+        "viento_max_kmh": 25,
+        "profundidad_min_m": 8
+      },
+      "especies_objetivo": [
+        "corvina",
+        "urta",
+        "pargo",
+        "serviola",
+        "choco"
+      ],
+      "nota_equipo": "Jig metálico 40-200g vertical o slow-pitch. Asist hooks delantero y trasero."
+    },
+    "curricán": {
+      "etiqueta": "Curricán",
+      "icono": "🎏",
+      "accesos_compatibles": [
+        "kayak",
+        "barco"
+      ],
+      "ideal": {
+        "altura_ola_max_m": 1.0,
+        "viento_max_kmh": 20
+      },
+      "especies_objetivo": [
+        "dorada",
+        "lubina",
+        "choco",
+        "serviola",
+        "atún"
+      ],
+      "nota_equipo": "Señuelo o cebo a remolque lento (2-4 nudos). Jibionera para choco, rapala para pelágicos."
+    }
+  },
+  "matriz_combinaciones": {
+    "nota": "Multiplicadores para acceso × técnica. Valor 0 = combinación no viable.",
+    "pie_surfcasting": {
+      "multiplicador": 1.0,
+      "viable": true
+    },
+    "pie_spinning": {
+      "multiplicador": 0.9,
+      "viable": true
+    },
+    "pie_egging": {
+      "multiplicador": 0.85,
+      "viable": true,
+      "nota": "Desde muelle o espigón"
+    },
+    "pie_rockfishing": {
+      "multiplicador": 1.0,
+      "viable": true
+    },
+    "pie_al_vivo": {
+      "multiplicador": 0.8,
+      "viable": true,
+      "nota": "Desde muelle o embarcadero"
+    },
+    "pie_jigging": {
+      "multiplicador": 0.0,
+      "viable": false,
+      "nota": "Necesita profundidad"
+    },
+    "pie_curricán": {
+      "multiplicador": 0.0,
+      "viable": false
+    },
+    "pato_rockfishing": {
+      "multiplicador": 1.1,
+      "viable": true,
+      "nota": "Combinación estrella del pato"
+    },
+    "pato_surfcasting": {
+      "multiplicador": 0.0,
+      "viable": false
+    },
+    "pato_spinning": {
+      "multiplicador": 0.0,
+      "viable": false
+    },
+    "pato_egging": {
+      "multiplicador": 0.0,
+      "viable": false
+    },
+    "pato_al_vivo": {
+      "multiplicador": 0.0,
+      "viable": false
+    },
+    "pato_jigging": {
+      "multiplicador": 0.0,
+      "viable": false
+    },
+    "pato_curricán": {
+      "multiplicador": 0.0,
+      "viable": false
+    },
+    "kayak_spinning": {
+      "multiplicador": 1.0,
+      "viable": true
+    },
+    "kayak_egging": {
+      "multiplicador": 1.1,
+      "viable": true,
+      "nota": "Silencioso — ideal para choco"
+    },
+    "kayak_al_vivo": {
+      "multiplicador": 1.05,
+      "viable": true
+    },
+    "kayak_jigging": {
+      "multiplicador": 0.95,
+      "viable": true
+    },
+    "kayak_curricán": {
+      "multiplicador": 0.9,
+      "viable": true,
+      "nota": "Solo kayak de pedales"
+    },
+    "kayak_rockfishing": {
+      "multiplicador": 0.85,
+      "viable": true,
+      "nota": "Acercarse a zonas rocosas"
+    },
+    "kayak_surfcasting": {
+      "multiplicador": 0.0,
+      "viable": false
+    },
+    "barco_spinning": {
+      "multiplicador": 0.95,
+      "viable": true
+    },
+    "barco_egging": {
+      "multiplicador": 1.0,
+      "viable": true
+    },
+    "barco_al_vivo": {
+      "multiplicador": 1.15,
+      "viable": true,
+      "nota": "Máxima eficacia — movilidad total"
+    },
+    "barco_jigging": {
+      "multiplicador": 1.1,
+      "viable": true
+    },
+    "barco_curricán": {
+      "multiplicador": 1.15,
+      "viable": true
+    },
+    "barco_rockfishing": {
+      "multiplicador": 0.8,
+      "viable": true,
+      "nota": "Fondeo sobre arrecife"
+    },
+    "barco_surfcasting": {
+      "multiplicador": 0.0,
+      "viable": false
+    }
+  },
+  "especies": {
+    "choco": {
+      "nombre": "Choco",
+      "nombre_cientifico": "Sepia officinalis",
+      "emoji": "🦑",
+      "temporada_pico": [
+        "feb",
+        "mar",
+        "abr",
+        "may"
+      ],
+      "registros_feedback": 1,
+      "ajustado_por_feedback": false,
+      "mejores_combinaciones": [
+        "kayak_egging",
+        "barco_curricán",
+        "barco_egging",
+        "pie_egging"
+      ],
+      "condiciones": {
+        "velocidad_viento_kmh": {
+          "ideal_min": 0,
+          "ideal_max": 12,
+          "aceptable_max": 20,
+          "peso": 0.25,
+          "valor_referencia": 8
+        },
+        "direccion_viento": {
+          "preferida": [
+            "O",
+            "SO",
+            "NO"
+          ],
+          "penalizada": [
+            "E",
+            "NE"
+          ],
+          "peso": 0.15
+        },
+        "altura_ola_m": {
+          "ideal_min": 0.2,
+          "ideal_max": 0.8,
+          "aceptable_max": 1.2,
+          "peso": 0.2,
+          "valor_referencia": 0.4
+        },
+        "estado_marea": {
+          "preferido": [
+            "entrante",
+            "llena"
+          ],
+          "aceptable": [
+            "vaciante"
+          ],
+          "penalizado": [
+            "baja mar"
+          ],
+          "peso": 0.2,
+          "valor_referencia": "entrante"
+        },
+        "tendencia_presion": {
+          "preferida": [
+            "estable",
+            "subiendo"
+          ],
+          "penalizada": [
+            "bajando"
+          ],
+          "peso": 0.1,
+          "valor_referencia": "estable"
+        },
+        "temp_agua_c": {
+          "ideal_min": 14,
+          "ideal_max": 18,
+          "aceptable_min": 12,
+          "aceptable_max": 20,
+          "peso": 0.1,
+          "valor_referencia": 16.2
+        }
+      },
+      "zonas_por_combinacion": {
+        "kayak_egging": [
+          "laguna_el_portil",
+          "rias_odiel_interior",
+          "bocana_punta_umbria"
+        ],
+        "barco_curricán": [
+          "bocana_punta_umbria_14m",
+          "punta_del_sebo_fondos",
+          "canal_odiel",
+          "bajo_del_caballo"
+        ],
+        "barco_egging": [
+          "bocana_punta_umbria_14m",
+          "punta_del_sebo_fondos",
+          "canal_odiel",
+          "arrecifes_mazon"
+        ],
+        "pie_egging": [
+          "muelle_punta_umbria",
+          "espigon_huelva",
+          "espigon_mazon"
+        ],
+        "kayak_spinning": [
+          "laguna_el_portil",
+          "bocana_punta_umbria"
+        ],
+        "barco_jigging": [
+          "canal_odiel",
+          "punta_del_sebo_fondos"
+        ]
+      },
+      "referencia_dia_choco": {
+        "fecha": "2026-04-02",
+        "resultado": "buena pesca",
+        "acceso": "barco",
+        "tecnica": "curricán o egging de fondo",
+        "zona": "bocana_punta_umbria_14m",
+        "descripcion_zona": "Frente a la bocana de la ría de Punta Umbría, a 14 metros de profundidad",
+        "coordenadas_aproximadas": {
+          "lat": 37.183,
+          "lon": -6.97
+        },
+        "profundidad_m": 14,
+        "estacion_marea_referencia": "punta_umbria (id 35)",
+        "condiciones": {
+          "viento_kmh": 8,
+          "direccion_viento": "Poniente (O/SO)",
+          "altura_ola_m": 0.4,
+          "temp_mar_c": 16.2,
+          "estado_marea": "entrante",
+          "coeficiente_marea_estimado": "medio (55-70)",
+          "visibilidad": "buena",
+          "presion_tendencia": "estable"
+        },
+        "nota": "Dato de campo confirmado por pescadores locales. Fondo de arena/fango a 14m en la bocana. La marea entrante concentra los chocos en esa zona."
+      }
+    },
+    "lubina": {
+      "nombre": "Lubina",
+      "nombre_cientifico": "Dicentrarchus labrax",
+      "emoji": "🐟",
+      "temporada_pico": [
+        "oct",
+        "nov",
+        "dic",
+        "ene",
+        "feb",
+        "mar"
+      ],
+      "registros_feedback": 0,
+      "ajustado_por_feedback": false,
+      "mejores_combinaciones": [
+        "pie_spinning",
+        "pie_surfcasting",
+        "kayak_spinning",
+        "barco_al_vivo"
+      ],
+      "condiciones": {
+        "velocidad_viento_kmh": {
+          "ideal_min": 10,
+          "ideal_max": 25,
+          "aceptable_max": 35,
+          "peso": 0.2
+        },
+        "altura_ola_m": {
+          "ideal_min": 0.5,
+          "ideal_max": 1.5,
+          "aceptable_max": 2.5,
+          "peso": 0.25
+        },
+        "estado_marea": {
+          "preferido": [
+            "entrante",
+            "vaciante"
+          ],
+          "aceptable": [
+            "llena",
+            "baja mar"
+          ],
+          "peso": 0.15
+        },
+        "fase_lunar": {
+          "preferida": [
+            "luna nueva",
+            "luna llena"
+          ],
+          "peso": 0.15
+        },
+        "momento_dia": {
+          "preferido": [
+            "amanecer",
+            "atardecer",
+            "noche"
+          ],
+          "aceptable": [
+            "mañana"
+          ],
+          "penalizado": [
+            "mediodia"
+          ],
+          "peso": 0.25
+        }
+      },
+      "zonas_por_combinacion": {
+        "pie_spinning": [
+          "espigon_huelva",
+          "espigon_mazon",
+          "bocana_punta_umbria",
+          "dique_levante"
+        ],
+        "pie_surfcasting": [
+          "rompientes_matalascanas",
+          "playa_mazon",
+          "el_rompido"
+        ],
+        "kayak_spinning": [
+          "rompientes_matalascanas",
+          "el_rompido",
+          "bocana_punta_umbria"
+        ],
+        "barco_al_vivo": [
+          "canal_odiel",
+          "bocana_punta_umbria",
+          "estuario_rio_tinto"
+        ],
+        "barco_curricán": [
+          "canal_odiel",
+          "estuario_rio_tinto"
+        ]
+      }
+    },
+    "dorada": {
+      "nombre": "Dorada",
+      "nombre_cientifico": "Sparus aurata",
+      "emoji": "🐠",
+      "temporada_pico": [
+        "may",
+        "jun",
+        "jul",
+        "ago",
+        "sep",
+        "oct"
+      ],
+      "registros_feedback": 0,
+      "ajustado_por_feedback": false,
+      "mejores_combinaciones": [
+        "barco_curricán",
+        "barco_al_vivo",
+        "kayak_al_vivo",
+        "pie_surfcasting"
+      ],
+      "condiciones": {
+        "temp_agua_c": {
+          "ideal_min": 18,
+          "ideal_max": 24,
+          "aceptable_min": 15,
+          "peso": 0.3
+        },
+        "altura_ola_m": {
+          "ideal_min": 0.0,
+          "ideal_max": 0.6,
+          "aceptable_max": 1.0,
+          "peso": 0.15
+        },
+        "estado_marea": {
+          "preferido": [
+            "entrante"
+          ],
+          "aceptable": [
+            "llena"
+          ],
+          "penalizado": [
+            "baja mar"
+          ],
+          "peso": 0.3
+        },
+        "velocidad_viento_kmh": {
+          "ideal_min": 0,
+          "ideal_max": 15,
+          "aceptable_max": 25,
+          "peso": 0.15
+        },
+        "tendencia_presion": {
+          "preferida": [
+            "estable",
+            "subiendo"
+          ],
+          "peso": 0.1
+        }
+      },
+      "zonas_por_combinacion": {
+        "barco_curricán": [
+          "puente_colon_odiel",
+          "estuario_rio_tinto",
+          "canal_odiel"
+        ],
+        "barco_al_vivo": [
+          "puente_colon_odiel",
+          "estuario_rio_tinto"
+        ],
+        "kayak_al_vivo": [
+          "rias_odiel_interior",
+          "laguna_el_portil",
+          "isla_bacuta"
+        ],
+        "kayak_curricán": [
+          "rias_odiel_interior",
+          "isla_bacuta"
+        ],
+        "pie_surfcasting": [
+          "el_rompido",
+          "playa_mazon",
+          "arenal_punta_umbria"
+        ]
+      }
+    },
+    "corvina": {
+      "nombre": "Corvina",
+      "nombre_cientifico": "Argyrosomus regius",
+      "emoji": "🐡",
+      "temporada_pico": [
+        "abr",
+        "may",
+        "jun",
+        "sep",
+        "oct"
+      ],
+      "registros_feedback": 0,
+      "ajustado_por_feedback": false,
+      "mejores_combinaciones": [
+        "barco_jigging",
+        "barco_al_vivo",
+        "pie_surfcasting",
+        "pie_spinning"
+      ],
+      "condiciones": {
+        "altura_ola_m": {
+          "ideal_min": 0.0,
+          "ideal_max": 0.5,
+          "aceptable_max": 1.0,
+          "peso": 0.25
+        },
+        "estado_marea": {
+          "preferido": [
+            "vaciante",
+            "baja mar"
+          ],
+          "aceptable": [
+            "entrante"
+          ],
+          "peso": 0.25
+        },
+        "velocidad_viento_kmh": {
+          "ideal_min": 0,
+          "ideal_max": 10,
+          "aceptable_max": 18,
+          "peso": 0.2
+        },
+        "temp_agua_c": {
+          "ideal_min": 16,
+          "ideal_max": 22,
+          "peso": 0.15
+        },
+        "tendencia_presion": {
+          "preferida": [
+            "estable",
+            "subiendo"
+          ],
+          "penalizada": [
+            "bajando"
+          ],
+          "peso": 0.15
+        }
+      },
+      "zonas_por_combinacion": {
+        "barco_jigging": [
+          "canal_odiel",
+          "dique_levante",
+          "punta_del_sebo_fondos"
+        ],
+        "barco_al_vivo": [
+          "canal_odiel",
+          "bocana_punta_umbria"
+        ],
+        "pie_spinning": [
+          "espigon_huelva",
+          "muelle_punta_umbria",
+          "dique_levante"
+        ],
+        "pie_surfcasting": [
+          "rompientes_matalascanas",
+          "playa_mazon",
+          "el_rompido"
+        ],
+        "kayak_jigging": [
+          "canal_odiel",
+          "bocana_punta_umbria"
+        ]
+      }
+    },
+    "chopa": {
+      "nombre": "Chopa",
+      "nombre_cientifico": "Spondyliosoma cantharus",
+      "emoji": "🐟",
+      "temporada_pico": [
+        "mar",
+        "abr",
+        "may",
+        "jun",
+        "sep",
+        "oct"
+      ],
+      "registros_feedback": 0,
+      "ajustado_por_feedback": false,
+      "mejores_combinaciones": [
+        "pie_spinning",
+        "pato_rockfishing",
+        "pie_rockfishing"
+      ],
+      "condiciones": {
+        "altura_ola_m": {
+          "ideal_min": 0.1,
+          "ideal_max": 0.8,
+          "aceptable_max": 1.5,
+          "peso": 0.2
+        },
+        "velocidad_viento_kmh": {
+          "ideal_min": 0,
+          "ideal_max": 20,
+          "aceptable_max": 30,
+          "peso": 0.2
+        },
+        "estado_marea": {
+          "preferido": [
+            "entrante",
+            "llena"
+          ],
+          "aceptable": [
+            "vaciante"
+          ],
+          "peso": 0.2
+        },
+        "temp_agua_c": {
+          "ideal_min": 14,
+          "ideal_max": 20,
+          "peso": 0.2
+        },
+        "momento_dia": {
+          "preferido": [
+            "amanecer",
+            "atardecer"
+          ],
+          "aceptable": [
+            "mañana",
+            "tarde"
+          ],
+          "peso": 0.2
+        }
+      },
+      "zonas_por_combinacion": {
+        "pie_spinning": [
+          "espigon_huelva",
+          "espigon_mazon",
+          "muelle_punta_umbria"
+        ],
+        "pie_rockfishing": [
+          "rocas_mazon",
+          "punta_del_sebo_fondos"
+        ],
+        "pato_rockfishing": [
+          "rocas_mazon_pato",
+          "zona_rocosa_portil"
+        ],
+        "kayak_spinning": [
+          "espigon_mazon",
+          "espigon_huelva"
+        ]
+      }
+    },
+    "sargo": {
+      "nombre": "Sargo",
+      "nombre_cientifico": "Diplodus sargus",
+      "emoji": "🐠",
+      "temporada_pico": [
+        "mar",
+        "abr",
+        "may",
+        "jun",
+        "sep",
+        "oct",
+        "nov"
+      ],
+      "registros_feedback": 0,
+      "ajustado_por_feedback": false,
+      "mejores_combinaciones": [
+        "pato_rockfishing",
+        "pie_rockfishing",
+        "pie_spinning"
+      ],
+      "condiciones": {
+        "altura_ola_m": {
+          "ideal_min": 0.0,
+          "ideal_max": 0.6,
+          "aceptable_max": 1.2,
+          "peso": 0.25
+        },
+        "temp_agua_c": {
+          "ideal_min": 14,
+          "ideal_max": 22,
+          "peso": 0.25
+        },
+        "estado_marea": {
+          "preferido": [
+            "entrante",
+            "llena"
+          ],
+          "aceptable": [
+            "vaciante"
+          ],
+          "peso": 0.25
+        },
+        "velocidad_viento_kmh": {
+          "ideal_min": 0,
+          "ideal_max": 15,
+          "aceptable_max": 25,
+          "peso": 0.15
+        },
+        "visibilidad_m": {
+          "ideal_min": 3,
+          "peso": 0.1
+        }
+      },
+      "zonas_por_combinacion": {
+        "pato_rockfishing": [
+          "rocas_mazon_pato",
+          "zona_rocosa_portil",
+          "rocas_punta_del_sebo"
+        ],
+        "pie_rockfishing": [
+          "rocas_mazon",
+          "dique_levante",
+          "espigon_huelva"
+        ],
+        "pie_spinning": [
+          "espigon_mazon",
+          "espigon_huelva",
+          "dique_levante"
+        ]
+      }
+    },
+    "urta": {
+      "nombre": "Urta",
+      "nombre_cientifico": "Pagrus pagrus",
+      "emoji": "🎏",
+      "temporada_pico": [
+        "jun",
+        "jul",
+        "ago",
+        "sep"
+      ],
+      "registros_feedback": 0,
+      "ajustado_por_feedback": false,
+      "mejores_combinaciones": [
+        "barco_jigging",
+        "barco_al_vivo",
+        "barco_curricán"
+      ],
+      "condiciones": {
+        "temp_agua_c": {
+          "ideal_min": 20,
+          "ideal_max": 26,
+          "peso": 0.35
+        },
+        "altura_ola_m": {
+          "ideal_min": 0.3,
+          "ideal_max": 1.0,
+          "peso": 0.25
+        },
+        "estado_marea": {
+          "preferido": [
+            "vaciante",
+            "baja mar"
+          ],
+          "peso": 0.25
+        },
+        "velocidad_viento_kmh": {
+          "ideal_min": 5,
+          "ideal_max": 20,
+          "peso": 0.15
+        }
+      },
+      "zonas_por_combinacion": {
+        "barco_jigging": [
+          "bajo_del_caballo",
+          "arrecifes_mazon",
+          "exterior_punta_umbria"
+        ],
+        "barco_al_vivo": [
+          "bajo_del_caballo",
+          "arrecifes_mazon"
+        ],
+        "barco_curricán": [
+          "exterior_punta_umbria",
+          "arrecifes_mazon"
+        ]
+      }
+    },
+    "mero": {
+      "nombre": "Mero",
+      "nombre_cientifico": "Epinephelus marginatus",
+      "emoji": "🐠",
+      "temporada_pico": [
+        "jun",
+        "jul",
+        "ago",
+        "sep"
+      ],
+      "registros_feedback": 0,
+      "ajustado_por_feedback": false,
+      "mejores_combinaciones": [
+        "pato_rockfishing",
+        "barco_jigging",
+        "barco_al_vivo"
+      ],
+      "condiciones": {
+        "temp_agua_c": {
+          "ideal_min": 20,
+          "ideal_max": 26,
+          "peso": 0.35
+        },
+        "visibilidad_m": {
+          "ideal_min": 4,
+          "peso": 0.3
+        },
+        "altura_ola_m": {
+          "ideal_min": 0.0,
+          "ideal_max": 0.4,
+          "peso": 0.2
+        },
+        "estado_marea": {
+          "preferido": [
+            "llena",
+            "entrante"
+          ],
+          "penalizado": [
+            "baja mar"
+          ],
+          "peso": 0.15
+        }
+      },
+      "zonas_por_combinacion": {
+        "pato_rockfishing": [
+          "rocas_mazon_pato",
+          "zona_rocosa_portil"
+        ],
+        "barco_jigging": [
+          "bajo_del_caballo",
+          "arrecifes_mazon"
+        ],
+        "barco_al_vivo": [
+          "bajo_del_caballo"
+        ]
+      }
+    }
+  },
+  "zonas": {
+    "muelle_punta_umbria": {
+      "nombre": "Punta Umbría — Muelle de ribera",
+      "lat": 37.1942,
+      "lon": -6.9633,
+      "habitat": [
+        "espigon",
+        "fondo_arena",
+        "estuario"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "tecnicas": [
+        "spinning",
+        "egging"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "llena"
+      ],
+      "abrigo_viento": [
+        "E",
+        "NE"
+      ],
+      "como_llegar": "Acceso público. Aparcamiento gratuito junto al muelle."
+    },
+    "espigon_huelva": {
+      "nombre": "Espigón de Huelva",
+      "lat": 37.26,
+      "lon": -6.944,
+      "habitat": [
+        "espigon",
+        "rocoso",
+        "estructura_portuaria"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "tecnicas": [
+        "spinning",
+        "egging",
+        "rockfishing"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "llena",
+        "vaciante"
+      ],
+      "abrigo_viento": [
+        "O",
+        "SO",
+        "S"
+      ],
+      "profundidad_m": "2-8m",
+      "como_llegar": "Libre. Paseo marítimo de Huelva.",
+      "nota": "Cabeza del espigón: mejores chopas y corvinas. Lateral oeste: sargos."
+    },
+    "dique_levante": {
+      "nombre": "Dique de Levante — Puerto de Huelva",
+      "lat": 37.265,
+      "lon": -6.935,
+      "habitat": [
+        "estructura_portuaria",
+        "canal_profundo"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "tecnicas": [
+        "spinning",
+        "rockfishing"
+      ],
+      "mejor_marea": [
+        "vaciante",
+        "baja mar"
+      ],
+      "abrigo_viento": [
+        "O",
+        "SO",
+        "NO"
+      ],
+      "profundidad_m": "5-15m",
+      "como_llegar": "Zona libre exterior. Consultar restricciones portuarias.",
+      "nota": "Las corvinas salen con la vaciante cerca de la base del dique."
+    },
+    "puente_colon_odiel": {
+      "nombre": "Puente del Odiel — Zona Colón",
+      "lat": 37.2533,
+      "lon": -6.9467,
+      "habitat": [
+        "estuario",
+        "marisma",
+        "canal_profundo",
+        "estructura"
+      ],
+      "accesos": [
+        "barco",
+        "kayak"
+      ],
+      "tecnicas": [
+        "curricán",
+        "al_vivo",
+        "egging",
+        "jigging"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [
+        "O",
+        "SO",
+        "S",
+        "E"
+      ],
+      "profundidad_m": "4-12m",
+      "como_llegar": "Barco o kayak desde la dársena de Huelva.",
+      "nota": "Las doradas rondan los fondos de arena entre las pilastras con la marea entrante."
+    },
+    "canal_odiel": {
+      "nombre": "Canal del Odiel — Zona central",
+      "lat": 37.24,
+      "lon": -6.95,
+      "habitat": [
+        "canal_profundo",
+        "estuario"
+      ],
+      "accesos": [
+        "barco"
+      ],
+      "tecnicas": [
+        "jigging",
+        "al_vivo",
+        "curricán",
+        "egging"
+      ],
+      "mejor_marea": [
+        "vaciante"
+      ],
+      "abrigo_viento": [
+        "O",
+        "SO",
+        "S",
+        "E",
+        "N"
+      ],
+      "profundidad_m": "8-20m",
+      "como_llegar": "Solo barco. Canal balizado navegable."
+    },
+    "laguna_el_portil": {
+      "nombre": "El Portil — Laguna y bocana",
+      "lat": 37.2078,
+      "lon": -7.0111,
+      "habitat": [
+        "laguna",
+        "fondo_arena",
+        "posidonia"
+      ],
+      "accesos": [
+        "kayak"
+      ],
+      "tecnicas": [
+        "egging",
+        "spinning",
+        "al_vivo"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [
+        "E",
+        "NE",
+        "N"
+      ],
+      "como_llegar": "Lanzamiento de kayak desde la playa norte de la laguna."
+    },
+    "zona_rocosa_portil": {
+      "nombre": "El Portil — Zona rocosa (pato)",
+      "lat": 37.205,
+      "lon": -7.015,
+      "habitat": [
+        "arrecife_rocoso",
+        "posidonia",
+        "fondo_arena"
+      ],
+      "accesos": [
+        "pato"
+      ],
+      "tecnicas": [
+        "rockfishing"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "llena"
+      ],
+      "condiciones_pato": {
+        "corriente": "muy_baja",
+        "visibilidad_min_m": 3,
+        "temp_min_c": 17
+      },
+      "como_llegar": "Entrada al agua desde la playa sur de El Portil. Laguna protegida — corriente mínima.",
+      "nota": "Una de las mejores zonas de pato en Huelva. Agua muy calma y buena visibilidad."
+    },
+    "rias_odiel_interior": {
+      "nombre": "Rías interiores del Odiel",
+      "lat": 37.22,
+      "lon": -6.97,
+      "habitat": [
+        "estuario",
+        "marisma",
+        "manglar"
+      ],
+      "accesos": [
+        "kayak"
+      ],
+      "tecnicas": [
+        "al_vivo",
+        "curricán",
+        "egging",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [
+        "O",
+        "SO",
+        "S",
+        "E",
+        "N",
+        "NO"
+      ],
+      "como_llegar": "Embarcadero de Corrales. Solo kayak o piragua. Zona de reserva.",
+      "nota": "Silencio total — el kayak tiene una ventaja enorme sobre cualquier embarcación con motor."
+    },
+    "isla_bacuta": {
+      "nombre": "Isla de Bacuta — Marismas",
+      "lat": 37.21,
+      "lon": -6.96,
+      "habitat": [
+        "estuario",
+        "marisma",
+        "posidonia"
+      ],
+      "accesos": [
+        "kayak"
+      ],
+      "tecnicas": [
+        "al_vivo",
+        "curricán"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [
+        "O",
+        "SO",
+        "S",
+        "E",
+        "N"
+      ],
+      "como_llegar": "Solo kayak. Reserva natural — sin motor.",
+      "nota": "Zona virgen. Doradas y lubinas grandes con marea entrante."
+    },
+    "bocana_punta_umbria": {
+      "nombre": "Bocana de Punta Umbría",
+      "lat": 37.185,
+      "lon": -6.975,
+      "habitat": [
+        "bocana",
+        "fondo_arena",
+        "canal"
+      ],
+      "accesos": [
+        "barco",
+        "kayak",
+        "pie"
+      ],
+      "tecnicas": [
+        "spinning",
+        "al_vivo",
+        "egging",
+        "jigging"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "vaciante"
+      ],
+      "abrigo_viento": [
+        "E",
+        "NE",
+        "N"
+      ],
+      "como_llegar": "Muelle pesquero (pie) o por el canal en barco o kayak."
+    },
+    "punta_del_sebo_fondos": {
+      "nombre": "Punta del Sebo — Zona exterior",
+      "lat": 37.2694,
+      "lon": -6.9361,
+      "habitat": [
+        "rocoso",
+        "canal_profundo",
+        "fondo_arena"
+      ],
+      "accesos": [
+        "barco",
+        "pie"
+      ],
+      "tecnicas": [
+        "jigging",
+        "curricán",
+        "egging",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "vaciante"
+      ],
+      "abrigo_viento": [
+        "E",
+        "NE",
+        "N"
+      ],
+      "profundidad_m": "4-15m",
+      "como_llegar": "Barco o muelle junto al monumento a Colón."
+    },
+    "espigon_mazon": {
+      "nombre": "Mazagón — Espigón Este",
+      "lat": 37.1291,
+      "lon": -6.8282,
+      "habitat": [
+        "espigon",
+        "rocoso",
+        "fondo_arena"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "tecnicas": [
+        "spinning",
+        "egging",
+        "rockfishing"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "vaciante"
+      ],
+      "abrigo_viento": [
+        "E",
+        "SE"
+      ],
+      "como_llegar": "Libre. Paseo marítimo de Mazagón."
+    },
+    "playa_mazon": {
+      "nombre": "Mazagón — Playa y rompientes",
+      "lat": 37.123,
+      "lon": -6.815,
+      "habitat": [
+        "playa_surf",
+        "fondo_arena"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "tecnicas": [
+        "surfcasting"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [],
+      "como_llegar": "Acceso libre desde la urbanización de Mazagón."
+    },
+    "rocas_mazon": {
+      "nombre": "Mazagón — Zona rocosa (desde tierra)",
+      "lat": 37.127,
+      "lon": -6.832,
+      "habitat": [
+        "rocoso",
+        "arrecife"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "tecnicas": [
+        "rockfishing",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "llena"
+      ],
+      "abrigo_viento": [
+        "E",
+        "SE"
+      ],
+      "como_llegar": "Caminos junto al espigón. Cuidado con las rocas húmedas."
+    },
+    "rocas_mazon_pato": {
+      "nombre": "Mazagón — Zona rocosa (pato)",
+      "lat": 37.1265,
+      "lon": -6.833,
+      "habitat": [
+        "arrecife_rocoso",
+        "posidonia"
+      ],
+      "accesos": [
+        "pato"
+      ],
+      "tecnicas": [
+        "rockfishing"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "llena"
+      ],
+      "condiciones_pato": {
+        "corriente": "baja",
+        "visibilidad_min_m": 4,
+        "temp_min_c": 17
+      },
+      "como_llegar": "Entrada al agua desde la zona rocosa del espigón. Boya obligatoria.",
+      "nota": "Fondos rocosos con posidonia 2-6m. Sargos, chopas, serrano en abundancia."
+    },
+    "rocas_punta_del_sebo": {
+      "nombre": "Punta del Sebo — Fondos rocosos (pato)",
+      "lat": 37.268,
+      "lon": -6.937,
+      "habitat": [
+        "rocoso",
+        "fondo_arena"
+      ],
+      "accesos": [
+        "pato",
+        "pie"
+      ],
+      "tecnicas": [
+        "rockfishing",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "llena"
+      ],
+      "condiciones_pato": {
+        "corriente": "baja",
+        "visibilidad_min_m": 3,
+        "temp_min_c": 16
+      },
+      "como_llegar": "Zona exterior junto al monumento. Boya recomendable."
+    },
+    "rompientes_matalascanas": {
+      "nombre": "Matalascañas — Rompientes",
+      "lat": 37.0103,
+      "lon": -6.5564,
+      "habitat": [
+        "playa_surf",
+        "rocoso",
+        "espigon"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "tecnicas": [
+        "surfcasting",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [],
+      "como_llegar": "Espigón oeste accesible a pie desde el núcleo de Matalascañas."
+    },
+    "estuario_rio_tinto": {
+      "nombre": "Estuario del Río Tinto",
+      "lat": 37.2333,
+      "lon": -6.9333,
+      "habitat": [
+        "estuario",
+        "marisma",
+        "fondo_arena"
+      ],
+      "accesos": [
+        "barco",
+        "kayak"
+      ],
+      "tecnicas": [
+        "curricán",
+        "al_vivo",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [
+        "O",
+        "SO",
+        "NO",
+        "E"
+      ],
+      "como_llegar": "Barco o kayak. Acceso en tierra muy limitado."
+    },
+    "el_rompido": {
+      "nombre": "El Rompido — Flecha y bocana",
+      "lat": 37.2206,
+      "lon": -7.1042,
+      "habitat": [
+        "playa_surf",
+        "bocana"
+      ],
+      "accesos": [
+        "pie",
+        "kayak"
+      ],
+      "tecnicas": [
+        "surfcasting",
+        "spinning",
+        "al_vivo"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "vaciante"
+      ],
+      "abrigo_viento": [
+        "E",
+        "NE"
+      ],
+      "como_llegar": "Ferry desde El Rompido pueblo o a pie desde Cartaya."
+    },
+    "bajo_del_caballo": {
+      "nombre": "Bajo del Caballo — Arrecife exterior",
+      "lat": 37.11,
+      "lon": -6.89,
+      "habitat": [
+        "arrecife_rocoso",
+        "posidonia"
+      ],
+      "accesos": [
+        "barco"
+      ],
+      "tecnicas": [
+        "jigging",
+        "al_vivo",
+        "curricán"
+      ],
+      "mejor_marea": [
+        "vaciante"
+      ],
+      "abrigo_viento": [],
+      "profundidad_m": "8-25m",
+      "como_llegar": "Solo barco. Unos 3 millas al sur de Mazagón.",
+      "nota": "El mejor bajo de urta de toda la costa de Huelva."
+    },
+    "arrecifes_mazon": {
+      "nombre": "Mazagón — Arrecifes exteriores",
+      "lat": 37.115,
+      "lon": -6.845,
+      "habitat": [
+        "arrecife_rocoso",
+        "posidonia"
+      ],
+      "accesos": [
+        "barco"
+      ],
+      "tecnicas": [
+        "jigging",
+        "al_vivo",
+        "curricán",
+        "egging"
+      ],
+      "mejor_marea": [
+        "vaciante",
+        "baja mar"
+      ],
+      "abrigo_viento": [],
+      "profundidad_m": "6-18m",
+      "como_llegar": "Barco desde el puerto de Mazagón."
+    },
+    "exterior_punta_umbria": {
+      "nombre": "Punta Umbría — Zona exterior",
+      "lat": 37.18,
+      "lon": -6.99,
+      "habitat": [
+        "rocoso",
+        "fondo_arena"
+      ],
+      "accesos": [
+        "barco",
+        "kayak"
+      ],
+      "tecnicas": [
+        "jigging",
+        "curricán",
+        "al_vivo"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "vaciante"
+      ],
+      "abrigo_viento": [
+        "N",
+        "NE"
+      ],
+      "profundidad_m": "5-15m",
+      "como_llegar": "Barco o kayak desde el puerto de Punta Umbría."
+    },
+    "arenal_punta_umbria": {
+      "nombre": "Punta Umbría — Arenal Este",
+      "lat": 37.187,
+      "lon": -6.96,
+      "habitat": [
+        "playa_surf",
+        "fondo_arena"
+      ],
+      "accesos": [
+        "pie",
+        "kayak"
+      ],
+      "tecnicas": [
+        "surfcasting",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [
+        "N",
+        "NO"
+      ],
+      "como_llegar": "Acceso por el paseo de Punta Umbría hacia el este."
+    },
+    "bocana_punta_umbria_14m": {
+      "nombre": "Bocana Punta Umbría — Canal exterior (14m)",
+      "lat": 37.183,
+      "lon": -6.97,
+      "habitat": [
+        "canal_profundo",
+        "fondo_arena_fango",
+        "bocana"
+      ],
+      "accesos": [
+        "barco"
+      ],
+      "tecnicas": [
+        "curricán",
+        "egging",
+        "jigging",
+        "al_vivo"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "llena"
+      ],
+      "abrigo_viento": [
+        "E",
+        "NE",
+        "N"
+      ],
+      "profundidad_m": "12-16m",
+      "estacion_marea": "punta_umbria (id 35)",
+      "como_llegar": "Barco desde el puerto de Punta Umbría o desde Huelva. Salir al canal exterior frente a la bocana.",
+      "nota": "Zona de referencia del choco — buena pesca el 2 de abril de 2026 a 14m. Los chocos se concentran aquí con marea entrante buscando el alimento que arrastra la corriente del estuario."
+    },
+    "matalascanas_playa": {
+      "nombre": "Matalascañas — Playa abierta",
+      "lat": 37.0103,
+      "lon": -6.5564,
+      "habitat": [
+        "playa_surf",
+        "fondo_arena"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "accesos_restringidos": {
+        "kayak": "Solo con condiciones perfectas — costa expuesta. Ver condiciones_acceso.kayak.tipos_costa.costa_expuesta",
+        "pato": "Posible en zonas rocosas del espigón con calma total"
+      },
+      "tecnicas": [
+        "surfcasting",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "llena"
+      ],
+      "abrigo_viento": [],
+      "exposicion_costera": "expuesta",
+      "estacion_marea": "bonanza (id 37) — referencia más cercana",
+      "como_llegar": "Acceso por la N-442 hasta Matalascañas. Parking público.",
+      "nota": "Costa totalmente expuesta al Atlántico. Sin abrigo en ninguna dirección. Para kayak: solo con Poniente flojo (<8 km/h) y olas <0.3m. Lejos de ayuda — siempre con compañero y teléfono."
+    },
+    "matalascanas_espigon": {
+      "nombre": "Matalascañas — Espigón Oeste",
+      "lat": 37.0085,
+      "lon": -6.561,
+      "habitat": [
+        "espigon",
+        "rocoso",
+        "surf_beach"
+      ],
+      "accesos": [
+        "pie",
+        "pato"
+      ],
+      "accesos_restringidos": {
+        "kayak": "No recomendado — costa expuesta sin abrigo"
+      },
+      "tecnicas": [
+        "surfcasting",
+        "spinning",
+        "rockfishing"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [
+        "O",
+        "SO"
+      ],
+      "exposicion_costera": "semi_expuesta",
+      "estacion_marea": "bonanza (id 37)",
+      "condiciones_pato": {
+        "corriente": "baja con marea llena",
+        "visibilidad_min_m": 3,
+        "temp_min_c": 18,
+        "advertencia": "Consultar siempre el estado del espigón — las olas rompen con fuerza. Solo pato con calma total."
+      },
+      "como_llegar": "Caminando por la playa desde Matalascañas hacia el oeste ~500m.",
+      "nota": "El espigón da algo de abrigo por el lado oeste. Buenas chopas y corvinas al spinning. Para pato solo en condiciones de calma absoluta."
+    },
+    "pico_del_loro": {
+      "nombre": "Pico del Loro — Playa de Doñana",
+      "lat": 36.98,
+      "lon": -6.495,
+      "habitat": [
+        "playa_surf",
+        "fondo_arena",
+        "duna"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "accesos_restringidos": {
+        "kayak": "Absolutamente no recomendado — zona remota, sin ayuda, costa expuesta al SE",
+        "barco": "Fondeo posible en calma, pero zona de arena, sin abrigo"
+      },
+      "tecnicas": [
+        "surfcasting",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante",
+        "llena"
+      ],
+      "abrigo_viento": [],
+      "exposicion_costera": "expuesta",
+      "estacion_marea": "bonanza (id 37)",
+      "como_llegar": "4x4 por la playa desde Matalascañas (solo con permiso Doñana) o desde El Asperillo. Consultar permisos de acceso al Parque Nacional.",
+      "nota": "Zona virgen y remota dentro del Parque de Doñana. Surfcasting de gran calidad — corvinas, doradas, lenguados. Imprescindible vehículo todo terreno y permiso de acceso. Sin cobertura móvil en algunos puntos. Para kayak: NUNCA. Lejos de todo."
+    },
+    "el_asperillo": {
+      "nombre": "El Asperillo — Acantilados y playa",
+      "lat": 37.045,
+      "lon": -6.53,
+      "habitat": [
+        "playa_surf",
+        "fondo_arena",
+        "acantilado"
+      ],
+      "accesos": [
+        "pie"
+      ],
+      "accesos_restringidos": {
+        "kayak": "No recomendado — costa expuesta, acceso difícil"
+      },
+      "tecnicas": [
+        "surfcasting",
+        "spinning"
+      ],
+      "mejor_marea": [
+        "entrante"
+      ],
+      "abrigo_viento": [],
+      "exposicion_costera": "expuesta",
+      "estacion_marea": "interpolar entre mazon (id 36) y bonanza (id 37)",
+      "como_llegar": "Acceso por pista forestal desde Matalascañas hacia el oeste. Zona protegida.",
+      "nota": "Entre Mazagón y Matalascañas. Acantilados de arena roja característicos. Poco pescada por difícil acceso — buen potencial de corvinas y lubinas."
+    }
+  },
+  "historial_feedback": [],
+  "estaciones_marea_ihm": {
+    "nota": "Estaciones del Instituto Hidrográfico de la Marina (IHM) para la costa de Huelva. Fuente oficial Armada española. Sin clave.",
+    "base_url": "http://ideihm.covam.es/api-ihm/getmarea?request=gettide&format=json",
+    "url_fecha": "http://ideihm.covam.es/api-ihm/getmarea?request=gettide&format=json&date=YYYYMMDD",
+    "estaciones": {
+      "ayamonte": {
+        "id": 32,
+        "nombre": "Ayamonte",
+        "lat": 37.211667,
+        "lon": -7.405,
+        "zona_referencia": [
+          "ayamonte",
+          "isla_canela",
+          "vila_real_san_antonio"
+        ],
+        "url_hoy": "http://ideihm.covam.es/api-ihm/getmarea?request=gettide&id=32&format=json",
+        "nota": "Referencia para la desembocadura del Guadiana y zonas del Poniente de Huelva"
+      },
+      "isla_canela": {
+        "id": 33,
+        "nombre": "Marina de Isla Canela",
+        "lat": 37.188333,
+        "lon": -7.34,
+        "zona_referencia": [
+          "isla_canela",
+          "islantilla",
+          "la_antilla"
+        ],
+        "url_hoy": "http://ideihm.covam.es/api-ihm/getmarea?request=gettide&id=33&format=json",
+        "nota": "Referencia para el Poniente costero de Huelva"
+      },
+      "isla_cristina": {
+        "id": 34,
+        "nombre": "Isla Cristina",
+        "lat": 37.205,
+        "lon": -7.325,
+        "zona_referencia": [
+          "isla_cristina",
+          "el_terron",
+          "el_rompido_poniente"
+        ],
+        "url_hoy": "http://ideihm.covam.es/api-ihm/getmarea?request=gettide&id=34&format=json",
+        "nota": "Referencia para Isla Cristina y El Terrón"
+      },
+      "punta_umbria": {
+        "id": 35,
+        "nombre": "Punta Umbría",
+        "lat": 37.18,
+        "lon": -6.956667,
+        "zona_referencia": [
+          "punta_umbria",
+          "el_portil",
+          "el_rompido",
+          "rias_odiel",
+          "bocana_punta_umbria",
+          "canal_odiel",
+          "estuario_tinto"
+        ],
+        "url_hoy": "http://ideihm.covam.es/api-ihm/getmarea?request=gettide&id=35&format=json",
+        "nota": "ESTACIÓN PRINCIPAL — Estuario del Odiel, bocana, kayak, rías interiores. Referencia del día del choco (2 abr 2026)"
+      },
+      "mazon": {
+        "id": 36,
+        "nombre": "Mazagón",
+        "lat": 37.131667,
+        "lon": -6.833333,
+        "zona_referencia": [
+          "mazon",
+          "playa_mazon",
+          "arrecifes_mazon",
+          "bajo_del_caballo",
+          "matalascanas",
+          "espigon_mazon"
+        ],
+        "url_hoy": "http://ideihm.covam.es/api-ihm/getmarea?request=gettide&id=36&format=json",
+        "nota": "ESTACIÓN PRINCIPAL — Costa abierta, barco, surfcasting, arrecifes exteriores"
+      },
+      "bonanza": {
+        "id": 37,
+        "nombre": "Bonanza (Sanlúcar de Barrameda)",
+        "lat": 36.801667,
+        "lon": -6.338333,
+        "zona_referencia": [
+          "matalascanas",
+          "pico_del_loro",
+          "guadalquivir_sur",
+          "donana_costa"
+        ],
+        "url_hoy": "http://ideihm.covam.es/api-ihm/getmarea?request=gettide&id=37&format=json",
+        "nota": "Referencia para la costa este de Huelva (Matalascañas, Pico del Loro). Aunque es Cádiz, es la estación más cercana a esa franja de costa. Interpolar con Mazagón si se necesita mayor precisión."
+      }
+    },
+    "uso_por_zona": {
+      "estuario_odiel_tinto": "punta_umbria (id 35)",
+      "bocana_punta_umbria": "punta_umbria (id 35)",
+      "el_portil": "punta_umbria (id 35)",
+      "el_rompido": "punta_umbria (id 35)",
+      "rias_interiores": "punta_umbria (id 35)",
+      "espigon_huelva": "punta_umbria (id 35)",
+      "dique_levante": "punta_umbria (id 35)",
+      "punta_del_sebo": "punta_umbria (id 35)",
+      "canal_odiel": "punta_umbria (id 35)",
+      "mazon_espigon": "mazon (id 36)",
+      "playa_mazon": "mazon (id 36)",
+      "arrecifes_mazon": "mazon (id 36)",
+      "bajo_del_caballo": "mazon (id 36)",
+      "matalascanas": "bonanza (id 37) — más cercana que Mazagón",
+      "ayamonte_zona": "ayamonte (id 32)",
+      "isla_cristina_zona": "isla_cristina (id 34)",
+      "pico_del_loro": "bonanza (id 37)",
+      "costa_donana": "bonanza (id 37)"
+    }
+  }
+}
